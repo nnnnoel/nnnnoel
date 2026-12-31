@@ -6,9 +6,9 @@
 
 | | Company | Role | Stack |
 |---|---|---|---|
-| 2026.02 – now | V-IC Inc. | Product Engineer | React, Rust, Kotlin, Go, Terraform, Kubernetes |
+| 2026.02 – now | Clobe Inc. | Product Engineer | React, Rust, Kotlin, Go, Terraform, Kubernetes |
 | 2024.11 – 2026.01 | Flipster | Platform Engineer | React, Kotlin, Swift |
-| 2023.11 – 2024.03 | V-IC Inc. | Frontend Engineer | React, Terraform |
+| 2023.11 – 2024.03 | Clobe Inc. | Frontend Engineer | React, Terraform |
 | 2022.10 – 2023.11 | QuotaLab Inc. | Frontend Engineer | React, ANTLR, Kubernetes |
 | 2020.07 – 2022.09 | QueryPie Inc. | Software Engineer | React, Node.js, .NET Core, ANTLR, Kubernetes |
 | 2020.03 – 2020.06 | Actbase LLC. <sub>(closed)</sub> | Software Engineer | React, React Native, Objective-C, Java |
